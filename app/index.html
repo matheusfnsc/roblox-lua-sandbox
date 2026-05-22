@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Roblox Lua Sandbox</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark">RL</div>
+                <div>
+                    <h1>Roblox Lua Sandbox</h1>
+                    <p id="environmentLabel">Sandbox local</p>
+                </div>
+            </div>
+            <div class="status-strip">
+                <span id="robloxStatus" class="status-dot"></span>
+                <span id="robloxText">Verificando Roblox</span>
+                <button id="refreshButton" class="ghost-button" type="button">Atualizar</button>
+            </div>
+        </header>
+
+        <main class="workspace">
+            <aside class="sidebar">
+                <section class="panel">
+                    <div class="panel-heading">
+                        <h2>Arquivos</h2>
+                    </div>
+                    <div class="button-row">
+                        <button id="openButton" type="button">Abrir</button>
+                        <button id="saveButton" type="button">Salvar</button>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-heading">
+                        <h2>Exemplos</h2>
+                    </div>
+                    <div id="examplesList" class="stack-list"></div>
+                </section>
+
+                <section class="panel grow-panel">
+                    <div class="panel-heading">
+                        <h2>Historico</h2>
+                        <button id="clearHistoryButton" class="ghost-button" type="button">Limpar</button>
+                    </div>
+                    <div id="historyList" class="history-list"></div>
+                </section>
+            </aside>
+
+            <section class="editor-area">
+                <div class="editor-toolbar">
+                    <div>
+                        <span id="fileLabel" class="file-label">scratch.lua</span>
+                        <span id="validationLabel" class="validation-label">Pronto</span>
+                    </div>
+                    <div class="toolbar-actions">
+                        <button id="validateButton" class="secondary-button" type="button">Validar</button>
+                        <button id="runButton" class="primary-button" type="button">Executar</button>
+                    </div>
+                </div>
+                <textarea id="editor" spellcheck="false"></textarea>
+            </section>
+
+            <section class="output-area">
+                <div class="panel-heading">
+                    <h2>Saida</h2>
+                    <button id="clearOutputButton" class="ghost-button" type="button">Limpar</button>
+                </div>
+                <div id="metricsBar" class="metrics-bar">
+                    <span>Status: idle</span>
+                    <span>Tempo: 0ms</span>
+                    <span>Instrucoes: 0</span>
+                </div>
+                <div id="outputList" class="output-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="./renderer.js"></script>
+</body>
+</html>

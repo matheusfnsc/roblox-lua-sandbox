@@ -1,0 +1,27 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.vscode-test/
+*.vsix
+*.zip
+
+# IDEs
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build
+bin/
+obj/
+
+# Dependencies
+yarn.lock
+
